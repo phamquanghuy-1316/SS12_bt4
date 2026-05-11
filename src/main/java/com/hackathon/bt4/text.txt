@@ -1,0 +1,9 @@
+Spring Boot định nghĩa sẵn một tập hợp các cấu hình mặc định (ví dụ: server.port=8080, spring.datasource.url, spring.jpa.show-sql, …).
+
+Các giá trị này được quản lý trong Spring Boot Auto-Configuration và có thể được ghi đè bằng cách khai báo trong file application.properties hoặc application.yml.
+
+Danh sách đầy đủ các cấu hình có thể tìm thấy trong:
+
+Spring Boot Reference Documentation (phần Common application properties).
+
+File spring-configuration-metadata.json đi kèm trong dependency Spring Boot.
